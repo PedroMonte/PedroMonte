@@ -6,7 +6,7 @@
 
 ---
 
-## 🚀 Projects (Apps)
+## 🚀 Projects
 
 - **[GeneticGarden - SSC](https://github.com/PedroMonte/GeneticGarden)**  
   🏆 Playground winner of the [Swift Student Challenge 2025](https://www.wwdcscholars.com/s/69027380-4C13-486E-A44C-154A361E880F/2025).
@@ -46,7 +46,7 @@
 Swift, C++, Python, JavaScript, SQL  
 
 **iOS Development**  
-UIKit, SwiftUI, CoreData, SwiftData, CloudKit, MapKit, Firebase  
+UIKit, SwiftUI, CoreData, SwiftData, CloudKit, MapKit, SpriteKit, Firebase  
 
 **Testing**  
 XCTest  
