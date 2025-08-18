@@ -19,7 +19,7 @@
   React Native app developed for the Hacker Cidadão hackathon  
   🏆 3rd Place Overall  
 
-- **[Competitive Programming Library](https://github.com/pvom/cplib)**  
+- **[Competitive Programming Library](https://github.com/PedroMonte/cplib)**  
   Algorithms and data structures implemented for programming contests  
 
 - **[PG-Render](https://github.com/anasosl/PG-Render)**  
