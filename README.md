@@ -6,7 +6,7 @@
 
 ---
 
-## 🚀 Projects  
+## 🚀 Projects (Apps)
 
 - **[GeneticGarden - SSC](https://github.com/PedroMonte/GeneticGarden)**  
   🏆 Playground winner of the [Swift Student Challenge 2025](https://www.wwdcscholars.com/s/69027380-4C13-486E-A44C-154A361E880F/2025).
@@ -19,8 +19,12 @@
   React Native app developed for the Hacker Cidadão hackathon  
   🏆 3rd Place Overall  
 
+## 📱 Personal Projects
+
 - **[Competitive Programming Library](https://github.com/PedroMonte/cplib)**  
   Algorithms and data structures implemented for programming contests  
+
+## 🎓 Academic Projects
 
 - **[PG-Render](https://github.com/anasosl/PG-Render)**  
   C++ ray tracer developed for the Computer Graphics course  
